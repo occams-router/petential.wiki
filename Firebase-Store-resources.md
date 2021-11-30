@@ -11,7 +11,8 @@ Model Relational Data in Firestore NoSQL: https://www.youtube.com/watch?v=jm66TS
 Other assorted Firebase Resources:
 https://firebase.google.com/docs/firestore/data-model
 https://firebase.google.com/docs/database/rest/retrieve-data
-"Boilerplate" Options
+
+"Boilerplate" Options for React Native + Firebase:
 https://docs.expo.io/guides/using-firebase/
 https://expo.dev/@votepurchase/reactnative-expo-firebase-boilerplate
 https://github.com/instamobile/react-native-firebase
@@ -19,4 +20,9 @@ Tutorials
 https://bartlomiej-klocek.medium.com/how-to-integrate-react-native-firebase-into-expo-d34712eaf64d
 https://www.freecodecamp.org/news/react-native-firebase-tutorial/
 
+
+Multiple Types of Users: 
+https://stackoverflow.com/questions/43312896/how-to-separate-two-different-user-in-firebase-android-app
+https://stackoverflow.com/questions/46372780/android-firebase-different-types-of-users-login
+https://stackoverflow.com/questions/50070240/firebase-authentication-multiple-types-of-users
 
