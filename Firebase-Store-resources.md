@@ -26,3 +26,8 @@ https://stackoverflow.com/questions/43312896/how-to-separate-two-different-user-
 https://stackoverflow.com/questions/46372780/android-firebase-different-types-of-users-login
 https://stackoverflow.com/questions/50070240/firebase-authentication-multiple-types-of-users
 
+Linking between the authenticated user and user collection: 
+https://stackoverflow.com/questions/40000899/how-to-link-between-authenticated-users-and-database-in-firebase
+
+Seeding in Firebase: 
+https://medium.com/@devkarenc/journey-to-the-firebase-seeding-cloud-firestore-and-authentication-4934240438
