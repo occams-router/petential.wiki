@@ -1,3 +1,45 @@
+CRUD in Firebase:
+//get the reference to the collection
+const usersCollectionRef = collection(db, "users");
+//To add a doc to the collection, second argument is the data in an object
+await addDoc(usersCollectionRef, { name: 'sam' })
+//update a doc in the collection, second argument is the data being updated in an object
+const userDoc = doc(db, "users", id);
+    await updateDoc(userDoc, {});
+// Delete doc
+const userDoc = doc(db, "users", id);
+    await deleteDoc(userDoc);
+
+//Adding a listener in firebase in order to get real-time updates/have app display the most up to date info
+//To have component render updates immediately place a listener in use Effect
+//ex 
+//This implicit return allows us to unsubscribe
+//When you are no longer interested in listening to your data, you must detach your listener so that your event callbacks stop getting called. This allows the client to stop using bandwidth to receive updates.
+
+useEffect(
+    () =>
+//onSnapshot is listening for any changes to the specific collection we are querying, there can be multiple queries using where and orderBy...
+      onSnapshot(
+        query(
+          collection(db, 'messages'),
+          where('petRefId', '==', `${pet.id}`),
+          where('adopterRefId', '==', `${adopter.id}`),
+          orderBy('timestamp', 'desc')
+        ),
+//Here we are setting each message in the collection into our messages array in local state, mapping over each doc, spreading the data and adding an id
+        (snapshot) =>
+          setMessages(
+            snapshot.docs.map((doc) => ({
+              id: doc.id,
+              ...doc.data(),
+            }))
+          )
+      ),
+//Don't forget the dependency array as your second argument to prevent your page from re-rendering even if the data has not changed
+    []
+  );
+
+
 Many to Many relationships in Firebase: https://medium.com/firebase-tips-tricks/how-to-secure-many-to-many-relationships-in-firestore-d19f972fd4d3
 
 Firebase/Firestore Overview:
@@ -31,3 +73,4 @@ https://stackoverflow.com/questions/40000899/how-to-link-between-authenticated-u
 
 Seeding in Firebase: 
 https://medium.com/@devkarenc/journey-to-the-firebase-seeding-cloud-firestore-and-authentication-4934240438
+
