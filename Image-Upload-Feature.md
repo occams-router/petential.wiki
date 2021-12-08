@@ -4,7 +4,7 @@
 
 # Libraries & SDKs
 * Expo Image Picker
-* * testing
+  * testing
 * Expo Image Manipulator
 * Cloud Storage for Firebase
 * React Native Paper
