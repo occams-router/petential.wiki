@@ -21,4 +21,7 @@
 # Data Flow
 1. While on a profile form page, a user clicks on the Paper camera icon on the image input field.
 2. Their device requests permission to access their gallery, then launches their image gallery.
-3. Once the user selects an image, 
+3. Once the user selects an image, Expo Image Picker sends back a response to the client containing a URI. 
+4. This URI is then used for creating a [https://developer.mozilla.org/en-US/docs/Web/API/Blob](blob).
+5. The blob is resized using Expo Image Manipulator.
+6. The resized blob is uploaded to Cloud Storage using `uploadBytes`.
