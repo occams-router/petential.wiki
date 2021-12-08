@@ -2,17 +2,12 @@ Firestore is a NoSQL database that is hosted by Firebase.
 * Works in a system of collections, subcollections, and documents.
 * You can read more about it [here](https://firebase.google.com/docs/firestore/manage-data/structure-data)
 
-CRUD in Firebase:
-//get the reference to the collection
-const usersCollectionRef = collection(db, "users");
-//To add a doc to the collection, second argument is the data in an object
-await addDoc(usersCollectionRef, { name: 'sam' })
-//update a doc in the collection, second argument is the data being updated in an object
-const userDoc = doc(db, "users", id);
-    await updateDoc(userDoc, {});
-// Delete doc
-const userDoc = doc(db, "users", id);
-    await deleteDoc(userDoc);
+How to do basic CRUD operations in Firestore:
+* Getting the reference to a collection: `const usersCollectionRef = collection(db, "users");`
+* Getting the reference to a specific document in a collection (where 'id' is the name of the document): `const usersCollectionRef = collection(db, "users", id);`
+* Adding a document to a collection - the second argument is the data in an object: `await addDoc(usersCollectionRef, { name: 'sam' })`
+* Updating a document in a collection: `await updateDoc(doc(db, "users", id), { info: updatedInfo })`
+* Deleting a document in a collection: `await deleteDoc(doc(db, "users", id)`
 
 //Adding a listener in firebase in order to get real-time updates/have app display the most up to date info
 //To have component render updates immediately place a listener in use Effect
