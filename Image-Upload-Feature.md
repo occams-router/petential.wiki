@@ -23,11 +23,11 @@
 1. While on a profile form page, a user clicks on the Paper camera icon on the image input field.
 2. Their device requests permission to access their gallery, then launches their image gallery.
 3. Once the user selects an image, Expo Image Picker sends back a response to the client containing a URI. 
-4. This URI is then used for creating a [https://developer.mozilla.org/en-US/docs/Web/API/Blob](blob).
+4. This URI is then used for creating a [blob](https://developer.mozilla.org/en-US/docs/Web/API/Blob).
 5. The blob is resized using Expo Image Manipulator.
 6. The resized blob is uploaded to Cloud Storage using `uploadBytes`.
 
 ## Retrieving an Image and Storing Its URL in Firestore
 1. The URI from the uploaded image is used for creating a reference to the image in storage.
-2. Then, `getDownloadURL` from Firebase uses the image ref to retrieve a persistent URL.
-3. The URL is used to set the image URL for this profile in Firestore.
+2. Then, `getDownloadURL` uses the image ref to retrieve a persistent URL from Cloud Storage.
+3. The URL is used to rewrite the imageUrl for this profile's document in Firestore.
