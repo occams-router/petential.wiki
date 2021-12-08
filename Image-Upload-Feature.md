@@ -5,15 +5,17 @@
 # Libraries & SDKs
 * [Expo Image Picker](https://docs.expo.dev/versions/latest/sdk/imagepicker/)
   * `expo-image-picker` provides access to the system's UI for selecting images and videos from the phone's library or taking a photo with the camera.
+    * Used `requestMediaLibraryPermissionsAsync` for checking gallery permissions and `launchImageLibraryAsync` for launching the device's image library.
 * [Expo Image Manipulator](https://docs.expo.dev/versions/latest/sdk/imagemanipulator/)
   * `expo-image-manipulator` provides an API to modify images stored on the local file system.
+    * Used `manipulateAsync` for getting a new URI for a resized image.
 * [Cloud Storage for Firebase](https://firebase.google.com/docs/storage)
   * Cloud Storage for Firebase is built for app developers who need to store and serve user-generated content, such as photos or videos.
-  * Used `getStorage` for getting a reference to the storage service.
-  * Used `uploadBytes`, `getDownloadURL`, and `ref` for uploading and downloading to the cloud.
+    * Used `getStorage` for getting a reference to the storage service.
+    * Used `uploadBytes`, `getDownloadURL`, and `ref` for uploading and downloading to the cloud.
 * [React Native Paper](https://callstack.github.io/react-native-paper/)
   * Paper is a collection of customizable and production-ready components for React Native, following Google’s Material Design guidelines.
-  * Used `TextInput` and `TextInput.Icon` for input field and camera icon pressable button.
+    * Used `TextInput` and `TextInput.Icon` for input field and camera icon pressable button.
 
 
 # Data Flow
