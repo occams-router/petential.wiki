@@ -1,3 +1,7 @@
+Firestore is a NoSQL database that is hosted by Firebase.
+> Works in a system of collections, subcollections, and documents.
+> You can read more about it [here](https://firebase.google.com/docs/firestore/manage-data/structure-data)
+
 CRUD in Firebase:
 //get the reference to the collection
 const usersCollectionRef = collection(db, "users");
