@@ -9,7 +9,7 @@
 * [Expo Image Manipulator](https://docs.expo.dev/versions/latest/sdk/imagemanipulator/)
   * `expo-image-manipulator` provides an API to modify images stored on the local file system.
     * Used `manipulateAsync` for getting a new URI for a resized image.
-* [Cloud Storage for Firebase](https://firebase.google.com/docs/storage)
+* [Cloud Storage for Firebase](https://firebase.google.com/docs/storage/web/start)
   * Cloud Storage for Firebase is built for app developers who need to store and serve user-generated content, such as photos or videos.
     * Used `getStorage` for getting a reference to the storage service.
     * Used `uploadBytes`, `getDownloadURL`, and `ref` for uploading and downloading to the cloud.
@@ -19,3 +19,6 @@
 
 
 # Data Flow
+1. While on a profile form page, a user clicks on the Paper camera icon on the image input field.
+2. Their device requests permission to access their gallery, then launches their image gallery.
+3. Once the user selects an image, 
