@@ -28,4 +28,6 @@
 6. The resized blob is uploaded to Cloud Storage using `uploadBytes`.
 
 ## Retrieving an Image and Storing Its URL in Firestore
-1. The URI from the uploaded image is
+1. The URI from the uploaded image is used for creating a reference to the image in storage.
+2. Then, `getDownloadURL` from Firebase uses the image ref to retrieve a persistent URL.
+3. The URL is used to set the image URL for this profile in Firestore.
