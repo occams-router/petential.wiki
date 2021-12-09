@@ -15,7 +15,7 @@
     * Used `uploadBytes`, `getDownloadURL`, and `ref` for uploading and downloading to the cloud.
 * [React Native Paper](https://callstack.github.io/react-native-paper/)
   * Paper is a collection of customizable and production-ready components for React Native, following Google’s Material Design guidelines.
-    * Used `TextInput` and `TextInput.Icon` for input field and camera icon pressable button.
+    * Used `TextInput` and `TextInput.Icon` for input field and camera icon button.
 
 
 # Data Flow
